@@ -14,6 +14,7 @@ public class Main {
         myTruck.outPut();
         myTruck.newHeels(10);
 
+        System.out.println("Введите число: ");
         Child childObject = new Child();
         childObject.printParentNumber();
 

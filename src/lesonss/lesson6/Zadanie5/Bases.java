@@ -11,6 +11,5 @@ public class Bases {
         System.out.println("Ваш возраст: " + age);
     }
     public void getName() {
-        System.out.println("Метод родителя для имени");
     }
 }
